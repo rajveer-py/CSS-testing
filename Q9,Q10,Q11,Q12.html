@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+            animation: gd 10s infinite ease;
+            background: linear-gradient(120deg,rgb(239, 239, 139),rgb(242, 122, 122),pink);
+            background-size: 500%,500%;
+        }
+
+        @keyframes gd {
+
+            0%,100%
+            {
+                background-position: 50%;
+            }
+
+            50%
+            {
+                background-position: 100%;
+            }
+            
+        }
+        table {
+            width: 100%;
+            margin: 20px auto;
+            border: 3px solid black;
+            border-collapse: collapse;
+            border-radius: 10px;
+            
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            font-size: 16px;
+        }
+
+      
+        th {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+       
+        tr:nth-child(odd) {
+
+            background-color: aqua;
+            
+        }
+
+        
+        tr:nth-child(even) {
+
+            background-color: blueviolet;
+           
+        }
+
+        th
+        {
+            background-color: red;
+        }
+
+        
+        td:hover {
+
+            transition: transform 2s ease;
+            transform: rotateX(120deg);
+            transform: rotatey(120deg);
+            transform: rotateZ(120deg);
+            transform: scale(1);
+            transform: perspective(30px) rotateX(120deg);
+           
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <th>Roll Number</th>
+            <th>Student Name</th>
+            <th>HTML</th>
+            <th>CSS</th>
+            <th>JavaScript</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Rajveer Singh</td>
+            <td>85</td>
+            <td>90</td>
+            <td>88</td>
+           
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Aryan Sharma</td>
+            <td>78</td>
+            <td>82</td>
+            <td>80</td>
+           
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Priya Patel</td>
+            <td>92</td>
+            <td>95</td>
+            <td>89</td>
+            
+        </tr>
+
+        <tr>
+            <td>104</td>
+            <td>Neha Gupta</td>
+            <td>75</td>
+            <td>79</td>
+            <td>84</td>
+           
+        </tr>
+
+    </table>
+
+</body>
+</html>

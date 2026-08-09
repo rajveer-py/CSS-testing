@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body
+        {
+            background-color: aqua;
+            background: linear-gradient(120deg,rgb(239, 239, 139),rgb(242, 122, 122),pink);
+            background-size: 500%,500%;
+            animation: gd 10s infinite ease;
+        }
+
+         @keyframes gd {
+
+            0%,100%
+            {
+                background-position: 50%;
+            }
+
+            50%
+            {
+                background-position: 100%;
+            }
+            
+        }
+        td
+        {
+            color: red;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: x-large;
+            font-weight: 400;    
+        }
+        table
+        {
+            max-width: 1000px;
+            margin: auto;
+            border: 2px solid black;
+            border-radius: 10px;
+
+            box-shadow: 3px 3px 3px 3px;
+
+        }
+        button:hover
+        {
+            transition: transform 2s ease;
+            transform: rotateX(120deg);
+            transform: scale(1);
+            transform: skew(120deg);
+            
+        }
+    </style>
+</head>
+<body>
+
+     <form method="post" action="">
+	<table>
+	<tr>
+		<td>Name</td>
+		<td><input type="text" name=""></td>
+	</tr>
+	<tr>
+		<td>Email</td>
+		<td><input type="email" name=""></td>
+	</tr>
+	<tr>
+		<td>password</td>
+		<td><input type="password" name=""></td>
+	</tr>
+	<tr>
+		<td>Mobile Number</td>
+		<td><input type="number" name="" min="" max="10"></td>
+	</tr>
+	<tr>
+		<td>Gender</td>
+		<td><input type="text" name=""></td>
+	</tr>
+	<tr>
+		<td>DOB</td>
+		<td><input type="datetime-local" name=""></td>
+	</tr>
+	<tr>
+		<td>Address</td>
+		<td><input type="text" name=""></td>
+	</tr>
+	<tr>
+		<td>City</td>
+		<td><input type="text" name=""></td>
+	</tr>
+	<tr>
+	<td><button>Submit</button></td>
+	</tr>
+	</table>
+  </form>
+    
+</body>
+</html>
